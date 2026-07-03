@@ -1,0 +1,6 @@
+{
+  "name": "Atiswini Enterprise",
+  "description": "Enterprise retail management, POS, inventory tracker, and mobile money ledger for Atiswini Enterprise, Bulinga, Ghana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
